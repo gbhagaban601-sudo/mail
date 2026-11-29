@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mail",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-11-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "send_email": [
+    {
+      "name": "SEND_EMAIL"
+    }
+  ],
+  "vars": {
+    // 基础默认值，各账号可在 Cloudflare 控制台后台的「Variables and Secrets」中直接覆盖
+    "SITE_TITLE": "全球制造邮箱系统",
+    "DEFAULT_FROM_DOMAIN": "quanqiuzhizao.asia",
+    "RESEND_API_KEY": "709c854a-eaa4-4c7a-af13-1ee5ae5c30b7",
+    "ACCESS_PASSWORD": "lzq1234567"
+  }
+}
