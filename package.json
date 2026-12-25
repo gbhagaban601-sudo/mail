@@ -1,5 +1,5 @@
 {
-  "name": "mail",
+  "name": "cf-email-web-worker",
   "version": "1.0.0",
   "description": "Cloudflare Email Routing receiver with Web UI and D1 storage",
   "main": "src/index.ts",
